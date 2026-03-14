@@ -110,4 +110,43 @@ export const parts: Part[] = [
       },
     ],
   },
+  {
+    id: "6",
+    name: "Fan Mating Gear",
+    filename: "fan_mating_gear",
+    description: "Gear that meshes with the fan gear (15T). Provides gear reduction in the gear train.",
+    category: "Gears",
+    versions: [
+      {
+        version: "v0.0.1",
+        images: [
+          "/parts/fan_mating_gear/fan_mating_gear_v0-0-1/fan_mating_gear_v0-0-1.png",
+          "/parts/fan_mating_gear/fan_mating_gear_v0-0-1/estimation-time.png",
+        ],
+        drawing: "/parts/fan_mating_gear/fan_mating_gear_v0-0-1/fan_mating_gear_v0-0-1.pdf",
+        files: {
+          stl: "/parts/fan_mating_gear/fan_mating_gear_v0-0-1/fan_mating_gear_v0-0-1.stl",
+          gcode: "/parts/fan_mating_gear/fan_mating_gear_v0-0-1/fan_mating_gear_v0-0-1.gcode",
+          "3mf": "/parts/fan_mating_gear/fan_mating_gear_v0-0-1/fan_mating_gear_v0-0-1.3mf",
+        },
+      },
+    ],
+  },
+  {
+    id: "7",
+    name: "Bearing Housing 6001RS",
+    filename: "bearing_housing_6001rs",
+    description: "Housing shell for 6001RS bearing (12x28x8mm). Mounts the bearing in the gearbox assembly.",
+    category: "Tools",
+    versions: [
+      {
+        version: "v0.0.1",
+        images: [
+          "/parts/bearing_housing_6001rs/bearing_housing_6001rs_v0-0-1/bearing_housing_6001rs_v0-0-1.png",
+        ],
+        drawing: "/parts/bearing_housing_6001rs/bearing_housing_6001rs_v0-0-1/bearing_housing_6001rs_v0-0-1.pdf",
+        files: {},
+      },
+    ],
+  },
 ];
