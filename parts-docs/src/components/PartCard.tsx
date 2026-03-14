@@ -112,7 +112,7 @@ export function PartCard({ part }: PartCardProps) {
           )}
         </div>
         <h3 className="text-lg font-semibold text-gray-900 mb-1">{part.name}</h3>
-        <p className="text-sm text-gray-500 font-mono mb-2">{part.filename}</p>
+        <p className="text-sm text-gray-500 font-mono mb-2">{part.filename}_{currentVersion?.version.replace(/\./g, "-")}</p>
         <p className="text-sm text-gray-600 mb-3">{part.description}</p>
 
         {currentVersion && (
