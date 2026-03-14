@@ -149,4 +149,76 @@ export const parts: Part[] = [
       },
     ],
   },
+  {
+    id: "8",
+    name: "D6 Shaft Housing",
+    filename: "d6_shaft_housing",
+    description: "Housing for D6 (6mm) shaft. Supports and aligns the shaft in the gearbox assembly.",
+    category: "Tools",
+    versions: [
+      {
+        version: "v0.0.1",
+        images: [
+          "/parts/d6_shaft_housing/d6_shaft_housing_v0-0-1/d6_shaft_housing_v0-0-1.png",
+        ],
+        drawing: "/parts/d6_shaft_housing/d6_shaft_housing_v0-0-1/d6_shaft_housing_v0-0-1.pdf",
+        files: {},
+      },
+    ],
+  },
+  {
+    id: "9",
+    name: "Motor Mount",
+    filename: "motor_mount",
+    description: "Mounting bracket for motor. Secures the motor to the gearbox housing with screws.",
+    category: "Tools",
+    versions: [
+      {
+        version: "v0.0.1",
+        images: [
+          "/parts/motor_mount/motor_mount_v0-0-1/motor_mount_v0-0-1.png",
+          "/parts/motor_mount/motor_mount_v0-0-1/estimated-time.png",
+        ],
+        drawing: "/parts/motor_mount/motor_mount_v0-0-1/motor_mount_v0-0-1.pdf",
+        files: {
+          stl: "/parts/motor_mount/motor_mount_v0-0-1/motor_mount_v0-0-1.stl",
+          gcode: "/parts/motor_mount/motor_mount_v0-0-1/motor_mount_v0-0-1.gcode",
+          "3mf": "/parts/motor_mount/motor_mount_v0-0-1/motor_mount_v0-0-1.3mf",
+        },
+      },
+    ],
+  },
+  {
+    id: "10",
+    name: "Emax ECO II 2807 1300KV",
+    filename: "emax_eco_ii_2807_1300kv",
+    description: "Emax ECO II Series 2807 6S 1300KV brushless motor. Powers the gearbox.",
+    category: "Motors",
+    versions: [
+      {
+        version: "v0.0.1",
+        images: [
+          "/parts/emax_eco_ii_2807_1300kv/emax_eco_ii_2807_1300kv_v0-0-1/emax_eco_ii_2807_1300kv.png",
+        ],
+        files: {},
+      },
+    ],
+  },
+  {
+    id: "11",
+    name: "Shafts Pillar",
+    filename: "shafts_pillar",
+    description: "Pillar support for gear shafts. Provides structural alignment in the gearbox.",
+    category: "Tools",
+    versions: [
+      {
+        version: "v0.0.1",
+        images: [
+          "/parts/shafts_pillar/shafts_pillar_v0-0-1/shafts_pillar.png",
+        ],
+        drawing: "/parts/shafts_pillar/shafts_pillar_v0-0-1/shafts_pillar_v0-0-1.pdf",
+        files: {},
+      },
+    ],
+  },
 ];
