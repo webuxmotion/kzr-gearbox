@@ -62,6 +62,7 @@ export const parts: Part[] = [
           "/parts/compound_gear_46t_22t/compound_gear_46t_22t_v0-0-1/compound_gear_46t_22t_v0-0-1.png",
           "/parts/compound_gear_46t_22t/compound_gear_46t_22t_v0-0-1/estimated-time_v0-0-1.png",
         ],
+        drawing: "/parts/compound_gear_46t_22t/compound_gear_46t_22t_v0-0-1/compound_gear_46t_22t_v0-0-1.pdf",
         files: {
           stl: "/parts/compound_gear_46t_22t/compound_gear_46t_22t_v0-0-1/compound_gear_46t_22t_v0-0-1.stl",
           gcode: "/parts/compound_gear_46t_22t/compound_gear_46t_22t_v0-0-1/compound_gear_46t_22t_v0-0-1.gcode",
@@ -84,6 +85,28 @@ export const parts: Part[] = [
         ],
         drawing: "/parts/bearing_press_tool_696rs/bearing_press_tool_696rs_v0-0-1/bearing_press_tool_696rs_v0-0-1.pdf",
         files: {},
+      },
+    ],
+  },
+  {
+    id: "5",
+    name: "Wheel Gear",
+    filename: "wheel_gear",
+    description: "Final drive output gear mounted on the wheel axle. Last stage of the gear train.",
+    category: "Gears",
+    versions: [
+      {
+        version: "v0.0.1",
+        images: [
+          "/parts/wheel_gear/wheel_gear_v0-0-1/wheel_gear_v0-0-1.png",
+          "/parts/wheel_gear/wheel_gear_v0-0-1/estimated-time.png",
+        ],
+        drawing: "/parts/wheel_gear/wheel_gear_v0-0-1/wheel_gear_v0-0-1.pdf",
+        files: {
+          stl: "/parts/wheel_gear/wheel_gear_v0-0-1/wheel_gear_v0-0-1.stl",
+          gcode: "/parts/wheel_gear/wheel_gear_v0-0-1/wheel_gear_v0-0-1.gcode",
+          "3mf": "/parts/wheel_gear/wheel_gear_v0-0-1/wheel_gear_v0-0-1.3mf",
+        },
       },
     ],
   },
