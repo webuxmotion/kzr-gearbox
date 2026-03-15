@@ -221,4 +221,36 @@ export const parts: Part[] = [
       },
     ],
   },
+  {
+    id: "12",
+    name: "Gears Assembly",
+    filename: "gears_assembly",
+    description: "Complete gear train assembly. Shows all gears mounted together.",
+    category: "Assemblies",
+    versions: [
+      {
+        version: "v0.0.1",
+        images: [
+          "/parts/gears_assembly/gears_assembly_v0-0-1/gears_assembly_v0-0-1.png",
+        ],
+        files: {},
+      },
+    ],
+  },
+  {
+    id: "13",
+    name: "Motor Group",
+    filename: "motor_group",
+    description: "Motor assembly group. Includes motor, mount, and related components.",
+    category: "Assemblies",
+    versions: [
+      {
+        version: "v0.0.1",
+        images: [
+          "/parts/motor_group/motor_group_v0-0-1/motor_group_v0-0-1.png",
+        ],
+        files: {},
+      },
+    ],
+  },
 ];
